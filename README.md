@@ -581,14 +581,14 @@ void assert_failed(uint8_t *file, uint32_t line)
 
 #endif /* USE_FULL_ASSERT */
 
+
 ```
 
 
 ## Output screen shots of proteus  :
- <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c868b6df-e4bb-4752-a403-11bb4daf5980" />
- <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/116350a6-bb07-4023-8174-edb659006c4f" />
- <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/4cf36e5f-9b31-4643-b6f9-aade94a7fdb2" />
-
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/1b16201e-192c-4fa6-a2f6-21435dac77be" />
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/6818c1c3-96de-4145-9392-6c76205accc0" />
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/8f9bc921-10e5-42ec-894a-09cbf8c79306" />
 
 
  
